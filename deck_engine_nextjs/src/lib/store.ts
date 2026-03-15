@@ -61,9 +61,9 @@ interface DeckStore {
   reset: () => void
 }
 
-const INIT: Omit<DeckStore, keyof Omit<DeckStore, keyof Object>> = {
-  step: 'entry',
-  deckType: 'Executive Review',
+const INIT = {
+  step: 'entry' as Step,
+  deckType: 'Executive Review' as DeckType,
   userPrompt: '',
   theme: 'Executive Dark',
   tone: 'Professional',
